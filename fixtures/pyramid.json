@@ -1,0 +1,7 @@
+{
+  "_source": "PyramidCodeValidationResponse fields Message, Code, Claim, DecryptedJson (Dtos/Responses/PyramidCodeValidationResponse.cs:8-11, Device Pyramid). Values: old mock (UNVERIFIED). The old mock's IsSuccess field does not exist in the agent's DTO and is dropped.",
+  "Message": "Validation successful",
+  "Code": "SUCCESS",
+  "Claim": "153",
+  "DecryptedJson": "{\"flags\":\"\",\"hash\":\"21223221d71b85be19102727718f22b5be821e986b9bf88c871ad6bb8b1c8d1727d30df\"}"
+}

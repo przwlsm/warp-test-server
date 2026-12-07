@@ -1,0 +1,7 @@
+{
+  "_source": "PIN pad test input (UNVERIFIED values, old mock). EnterPin: secure key presses then EnterPinCompleted. SecureKeyPressed.PressedKey = the vendor SDK key name (Genmega BxPinPad.cs:455-462 key.ToString()) - UNVERIFIED, old mock value kept. InputData: these keys are pressed in turn, and only those the request's activeKeys allows are reported (PinPadService.HandleOnKeyPressedAsync :2284-2340, NUMBERS = any digit).",
+  "pinLength": 4,
+  "secureKey": "KEY_1",
+  "inputDataKeys": [],
+  "_inputDataKeys_note": "Empty by default (2026-12-05): a real customer presses nothing unless asked; the old mock's automatic KEY_2 typed a digit into every amount screen. Put keys here to simulate physical keypad presses."
+}

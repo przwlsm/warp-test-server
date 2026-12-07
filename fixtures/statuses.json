@@ -1,0 +1,15 @@
+{
+  "_source": "Status values the agent reads from the hardware - UNVERIFIED (device dependent); old mock values kept where it had them. Shapes: BillAcceptorStatusDetailResponse.cs, CashDispenserStatusDetailResponse.cs, ReceiptPrinterStatusDetailResponse.cs, BarcodeReaderStatusDetailResponse.cs, PinPadStatusDetailResponse.cs, CardReaderStatusResponse.cs, CardDispenserStatusResponse.cs (BridgeXAgent.Shared/Application/Dtos/Responses).",
+  "billAcceptor": { "StackerStatus": "LOW", "ShutterStatus": "UNKNOWN", "PositionStatus": "UNKNOWN" },
+  "cashDispenser": {
+    "_note": "GetBillDispenserStatus: IsAvailable = DeviceStatus == \"HEALTHY\" (CashDispenserService.cs:459, ApplicationConstant.DeviceHealthyeStatus). AllDeviceStatus uses DeviceHealth for DeviceStatus (TerminalService.cs:638) - old mock value DEVONLINE kept.",
+    "RetainBinStatus": null,
+    "RetractedBinStatus": "",
+    "MaxDispenseItems": 70,
+    "NumberOfLogicalUnits": 5,
+    "DeviceStatus": "HEALTHY",
+    "DeviceHealth": "DEVONLINE"
+  },
+  "receiptPrinter": { "PaperStatus": "FULL", "TonerStatus": null, "JamStatus": null, "DeviceStatus": "DEVONLINE", "CutterStatus": false },
+  "cardDispenser": { "Transporter": "OK", "Outlet": "OK", "RejectBin": "OK", "CardHopper": "OK", "RetrievalSolenoid": "OK" }
+}

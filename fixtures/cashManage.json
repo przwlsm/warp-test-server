@@ -1,0 +1,4 @@
+{
+  "_source": "Cassette / day total receipt text - old mock value (UNVERIFIED). Real: CashManagerResponse<T>.Data (Dtos/Responses/CashManagerResponse.cs:11, Device CashManage) holds the receipt text (CassetteInfoService.cs:2000-2014).",
+  "totalText": "        ***   CASSETTE TOTAL   ***\r\n       Start : 01/01/2005,01:01:00\r\n       Today : 12/25/2025 10:55:56\r\n           Terminal#: DNSFFFB2\r\n\r\nCST1Loaded         : 50($2000)\r\n        Dispensed  : 0\r\n        Rejected   : 0\r\n        Tested     : 3\r\n        Remaining  : 47($94000)\r\n\r\nCST2Loaded         : 50($500)\r\n        Dispensed  : 0\r\n        Rejected   : 3\r\n        Tested     : 3\r\n        Remaining  : 44($22000)\r\n\r\n"
+}

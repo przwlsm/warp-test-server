@@ -1,0 +1,1895 @@
+{
+ "_source": "Generated verbatim from BridgeXAgent.Shared/Common/Constants/*ErrorCodeConstant.cs (code, Title, Description, TechnicalMessage). detail = the ResponseStatusConstant each service BuildResponseMeta pairs with that code (detailSource = file:line in BridgeXAgent.Shared/Application/Services).",
+ "codes": {
+  "4000": {
+   "ErrorCode": "4000",
+   "ErrorTitle": "Failed",
+   "ErrorDescription": "Unable to complete the operation. Please try again.",
+   "TechnicalMessage": null,
+   "detail": null,
+   "detailSource": null,
+   "source": "CommonErrorCodeConstant.cs:13 (Failed)"
+  },
+  "5000": {
+   "ErrorCode": "5000",
+   "ErrorTitle": "Exception",
+   "ErrorDescription": "An unexpected error occurred. Please try again later.",
+   "TechnicalMessage": null,
+   "detail": null,
+   "detailSource": null,
+   "source": "CommonErrorCodeConstant.cs:20 (Exception)"
+  },
+  "BR_5000": {
+   "ErrorCode": "BR_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "Unable to scan the barcode. Please try again.",
+   "TechnicalMessage": "Unhandled exception occurred while processing the barcode scanner operation.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:805",
+   "source": "BarcodeReaderErrorCodeConstant.cs:5 (ExceptionOccured)"
+  },
+  "BR_5400": {
+   "ErrorCode": "BR_5400",
+   "ErrorTitle": "Device not available",
+   "ErrorDescription": "Barcode scanning is currently unavailable. Please try again later.",
+   "TechnicalMessage": "Barcode scanner reported itself as unavailable or disconnected.",
+   "detail": null,
+   "detailSource": null,
+   "source": "BarcodeReaderErrorCodeConstant.cs:13 (DeviceNotAvailable)"
+  },
+  "BR_4000": {
+   "ErrorCode": "BR_4000",
+   "ErrorTitle": "Bad request",
+   "ErrorDescription": "Unable to scan the barcode. Please try again.",
+   "TechnicalMessage": "Invalid or malformed request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:796",
+   "source": "BarcodeReaderErrorCodeConstant.cs:21 (BadRequest)"
+  },
+  "BR_5001": {
+   "ErrorCode": "BR_5001",
+   "ErrorTitle": "Service disposed",
+   "ErrorDescription": "Barcode scanning is currently unavailable. Please try again later.",
+   "TechnicalMessage": "Operation attempted on a disposed barcode scanner service instance.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:786",
+   "source": "BarcodeReaderErrorCodeConstant.cs:29 (Dispose)"
+  },
+  "BR_5200": {
+   "ErrorCode": "BR_5200",
+   "ErrorTitle": "FAILED",
+   "ErrorDescription": "Unable to scan the barcode. Please try again.",
+   "TechnicalMessage": "Barcode scanner operation failed to complete successfully.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:776",
+   "source": "BarcodeReaderErrorCodeConstant.cs:37 (FAILED)"
+  },
+  "BR_5201": {
+   "ErrorCode": "BR_5201",
+   "ErrorTitle": "TIMEOUT",
+   "ErrorDescription": "Scan timed out. Please scan the barcode again.",
+   "TechnicalMessage": "Barcode scanner did not return a result within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:706",
+   "source": "BarcodeReaderErrorCodeConstant.cs:45 (TIMEOUT)"
+  },
+  "BR_5202": {
+   "ErrorCode": "BR_5202",
+   "ErrorTitle": "BUSY",
+   "ErrorDescription": "Unable to scan the barcode right now. Please try again.",
+   "TechnicalMessage": "Barcode scanner is currently processing another request.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:716",
+   "source": "BarcodeReaderErrorCodeConstant.cs:53 (BUSY)"
+  },
+  "BR_5203": {
+   "ErrorCode": "BR_5203",
+   "ErrorTitle": "LINEDONW",
+   "ErrorDescription": "Barcode scanning is currently unavailable. Please try again later.",
+   "TechnicalMessage": "Communication with the barcode scanner has been interrupted or lost.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:766",
+   "source": "BarcodeReaderErrorCodeConstant.cs:61 (LINEDONW)"
+  },
+  "BR_5204": {
+   "ErrorCode": "BR_5204",
+   "ErrorTitle": "OTHER",
+   "ErrorDescription": "Unable to scan the barcode. Please try again.",
+   "TechnicalMessage": "Barcode scanner returned an unspecified error condition.",
+   "detail": null,
+   "detailSource": null,
+   "source": "BarcodeReaderErrorCodeConstant.cs:69 (OTHER)"
+  },
+  "BR_5205": {
+   "ErrorCode": "BR_5205",
+   "ErrorTitle": "NOTSUPPORT",
+   "ErrorDescription": "Unable to scan this barcode. Please try another barcode.",
+   "TechnicalMessage": "Requested operation is not supported by the barcode scanner or SDK.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:726",
+   "source": "BarcodeReaderErrorCodeConstant.cs:77 (NOTSUPPORT)"
+  },
+  "BR_5206": {
+   "ErrorCode": "BR_5206",
+   "ErrorTitle": "ALREADY_OPENED",
+   "ErrorDescription": "Unable to scan the barcode right now. Please try again.",
+   "TechnicalMessage": "Scanner session is already active or device is already open.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:736",
+   "source": "BarcodeReaderErrorCodeConstant.cs:85 (ALREADY_OPENED)"
+  },
+  "BR_5207": {
+   "ErrorCode": "BR_5207",
+   "ErrorTitle": "INVALID_PARAM",
+   "ErrorDescription": "Unable to scan the barcode. Please try again.",
+   "TechnicalMessage": "One or more supplied parameters are invalid, missing, or outside the supported range.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:746",
+   "source": "BarcodeReaderErrorCodeConstant.cs:93 (INVALID_PARAM)"
+  },
+  "BR_5208": {
+   "ErrorCode": "BR_5208",
+   "ErrorTitle": "SCANNING_WAIT",
+   "ErrorDescription": "Please scan your barcode.",
+   "TechnicalMessage": "Scanner is idle and waiting for barcode data to be presented.",
+   "detail": "ERROR",
+   "detailSource": "BarcodeReaderService.cs:756",
+   "source": "BarcodeReaderErrorCodeConstant.cs:101 (SCANNING_WAIT)"
+  },
+  "BA_4000": {
+   "ErrorCode": "BA_4000",
+   "ErrorTitle": "Bad request",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Invalid or malformed request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2269",
+   "source": "BillAcceptorErrorCodeConstant.cs:5 (BadRequest)"
+  },
+  "BA_5001": {
+   "ErrorCode": "BA_5001",
+   "ErrorTitle": "Service disposed",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Operation attempted on a disposed service instance.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2279",
+   "source": "BillAcceptorErrorCodeConstant.cs:13 (Dispose)"
+  },
+  "BA_0002": {
+   "ErrorCode": "BA_0002",
+   "ErrorTitle": "Device timeout",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Device did not respond within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2289",
+   "source": "BillAcceptorErrorCodeConstant.cs:21 (DeviceTimeout)"
+  },
+  "BA_0003": {
+   "ErrorCode": "BA_0003",
+   "ErrorTitle": "Device busy",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Device is currently processing another operation and cannot accept new requests.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2299",
+   "source": "BillAcceptorErrorCodeConstant.cs:29 (DeviceBusy)"
+  },
+  "BA_0005": {
+   "ErrorCode": "BA_0005",
+   "ErrorTitle": "Communication line down",
+   "ErrorDescription": "We are unable to accept the cash. Please try again later",
+   "TechnicalMessage": "Communication with the device failed. Connection is unavailable or interrupted.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2339",
+   "source": "BillAcceptorErrorCodeConstant.cs:37 (CommunicationLineDown)"
+  },
+  "BA_0006": {
+   "ErrorCode": "BA_0006",
+   "ErrorTitle": "Other device error",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Device returned an unspecified error condition.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2349",
+   "source": "BillAcceptorErrorCodeConstant.cs:45 (OtherDeviceError)"
+  },
+  "BA_0007": {
+   "ErrorCode": "BA_0007",
+   "ErrorTitle": "Function not supported",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Requested operation is not supported by the current device or firmware version.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2309",
+   "source": "BillAcceptorErrorCodeConstant.cs:53 (FunctionNotSupported)"
+  },
+  "BA_0010": {
+   "ErrorCode": "BA_0010",
+   "ErrorTitle": "Port already open",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Communication port is already open and active.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2319",
+   "source": "BillAcceptorErrorCodeConstant.cs:61 (PortAlreadyOpen)"
+  },
+  "BA_0016": {
+   "ErrorCode": "BA_0016",
+   "ErrorTitle": "Invalid parameter",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "One or more supplied parameters are invalid, missing, or out of range.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2329",
+   "source": "BillAcceptorErrorCodeConstant.cs:69 (InvalidParameter)"
+  },
+  "BA_1001": {
+   "ErrorCode": "BA_1001",
+   "ErrorTitle": "Cashbox removed",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Cashbox removal detected. Device operation cannot continue until the cashbox is reinstalled.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2389",
+   "source": "BillAcceptorErrorCodeConstant.cs:77 (CashboxRemoved)"
+  },
+  "BA_3023": {
+   "ErrorCode": "BA_3023",
+   "ErrorTitle": "SDK not support",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Requested feature or operation is not supported by the installed SDK version.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2399",
+   "source": "BillAcceptorErrorCodeConstant.cs:85 (SdkNotSupport)"
+  },
+  "BA_0021": {
+   "ErrorCode": "BA_0021",
+   "ErrorTitle": "Escrow Empty",
+   "ErrorDescription": "No cash was detected. Please insert your cash again.",
+   "TechnicalMessage": "No note is currently present in the escrow position.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2359",
+   "source": "BillAcceptorErrorCodeConstant.cs:93 (EscrowEmpty)"
+  },
+  "BA_0022": {
+   "ErrorCode": "BA_0022",
+   "ErrorTitle": "Note already present",
+   "ErrorDescription": "Please wait while your cash is being processed.",
+   "TechnicalMessage": "A note is already present in the escrow position.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2379",
+   "source": "BillAcceptorErrorCodeConstant.cs:101 (EscrowPresent)"
+  },
+  "BA_0023": {
+   "ErrorCode": "BA_0023",
+   "ErrorTitle": "Stacker Full",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "The stacker is full and cannot accept additional notes.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2369",
+   "source": "BillAcceptorErrorCodeConstant.cs:109 (StackerFull)"
+  },
+  "BA_5000": {
+   "ErrorCode": "BA_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "An unexpected exception occurred while processing the device operation.",
+   "detail": "ERROR",
+   "detailSource": "BillAcceptorService.cs:2409",
+   "source": "BillAcceptorErrorCodeConstant.cs:117 (ExceptionOccured)"
+  },
+  "BA_5400": {
+   "ErrorCode": "BA_5400",
+   "ErrorTitle": "Device not available",
+   "ErrorDescription": "We are unable to accept cash at this time.",
+   "TechnicalMessage": "Bill acceptor reported itself as unavailable or disconnected.",
+   "detail": null,
+   "detailSource": null,
+   "source": "BillAcceptorErrorCodeConstant.cs:125 (DeviceNotAvailable)"
+  },
+  "CD_4000": {
+   "ErrorCode": "CD_4000",
+   "ErrorTitle": "Bad request",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Invalid or malformed request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1695",
+   "source": "CardDispenserErrorCodeConstant.cs:5 (BadRequest)"
+  },
+  "CD_5001": {
+   "ErrorCode": "CD_5001",
+   "ErrorTitle": "Service disposed",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Operation attempted on a disposed card dispenser service instance.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1705",
+   "source": "CardDispenserErrorCodeConstant.cs:13 (Dispose)"
+  },
+  "CD_0001": {
+   "ErrorCode": "CD_0001",
+   "ErrorTitle": "Device failed",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Card dispenser reported a device failure during operation.",
+   "detail": null,
+   "detailSource": null,
+   "source": "CardDispenserErrorCodeConstant.cs:21 (DeviceFailed)"
+  },
+  "CD_0002": {
+   "ErrorCode": "CD_0002",
+   "ErrorTitle": "Device timeout",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Card dispenser did not respond within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1715",
+   "source": "CardDispenserErrorCodeConstant.cs:29 (DeviceTimeout)"
+  },
+  "CD_0003": {
+   "ErrorCode": "CD_0003",
+   "ErrorTitle": "Device busy",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Card dispenser is processing another command and cannot accept a new request.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1725",
+   "source": "CardDispenserErrorCodeConstant.cs:37 (DeviceBusy)"
+  },
+  "CD_0005": {
+   "ErrorCode": "CD_0005",
+   "ErrorTitle": "Device not connected",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Communication with the card dispenser could not be established or was interrupted.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1735",
+   "source": "CardDispenserErrorCodeConstant.cs:45 (NotConnected)"
+  },
+  "CD_0007": {
+   "ErrorCode": "CD_0007",
+   "ErrorTitle": "Function not supported",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Requested operation is not supported by the current device firmware or SDK version.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1765",
+   "source": "CardDispenserErrorCodeConstant.cs:53 (FunctionNotSupported)"
+  },
+  "CD_0010": {
+   "ErrorCode": "CD_0010",
+   "ErrorTitle": "Port already open",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Attempted to open a communication port that is already active.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1775",
+   "source": "CardDispenserErrorCodeConstant.cs:61 (AlreadyOpen)"
+  },
+  "CD_0011": {
+   "ErrorCode": "CD_0011",
+   "ErrorTitle": "Invalid parameter",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "One or more supplied parameters are invalid, missing, or outside the supported range.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1785",
+   "source": "CardDispenserErrorCodeConstant.cs:69 (InvalidParameter)"
+  },
+  "CD_0012": {
+   "ErrorCode": "CD_0012",
+   "ErrorTitle": "Operation cancelled",
+   "ErrorDescription": "The card dispensing operation was cancelled.",
+   "TechnicalMessage": "The I/O operation was cancelled before completion.",
+   "detail": "CANCELLED",
+   "detailSource": "CardDispenserService.cs:1795",
+   "source": "CardDispenserErrorCodeConstant.cs:77 (CancelIo)"
+  },
+  "CD_3023": {
+   "ErrorCode": "CD_3023",
+   "ErrorTitle": "SDK not support",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Required SDK functionality is unavailable or SDK initialization failed.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1805",
+   "source": "CardDispenserErrorCodeConstant.cs:85 (SdkNotSupport)"
+  },
+  "CD_5000": {
+   "ErrorCode": "CD_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Unhandled exception occurred while processing the card dispenser operation.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1851",
+   "source": "CardDispenserErrorCodeConstant.cs:93 (ExceptionOccured)"
+  },
+  "CD_5401": {
+   "ErrorCode": "CD_5401",
+   "ErrorTitle": "Card dispenser disconnected",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "The card dispenser answered a command with device error reason -2, meaning it did not respond at all. The cable, power or COM port should be checked.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1745",
+   "source": "CardDispenserErrorCodeConstant.cs:101 (DeviceDisconnected)"
+  },
+  "CD_5400": {
+   "ErrorCode": "CD_5400",
+   "ErrorTitle": "Device not available",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Card dispenser reported itself as unavailable or disconnected.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1755",
+   "source": "CardDispenserErrorCodeConstant.cs:109 (DeviceNotAvailable)"
+  },
+  "CD_0101": {
+   "ErrorCode": "CD_0101",
+   "ErrorTitle": "Reject bin full",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Reject bin capacity exceeded. Device cannot process additional rejected cards.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1814",
+   "source": "CardDispenserErrorCodeConstant.cs:117 (RejectBinFull)"
+  },
+  "CD_0102": {
+   "ErrorCode": "CD_0102",
+   "ErrorTitle": "Card present in outlet",
+   "ErrorDescription": "Please take your card to continue.",
+   "TechnicalMessage": "Outlet sensor detected a card at the exit position. New dispense operations are blocked.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1832",
+   "source": "CardDispenserErrorCodeConstant.cs:125 (CardPresentInOutlet)"
+  },
+  "CD_0103": {
+   "ErrorCode": "CD_0103",
+   "ErrorTitle": "Card hopper full",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Card hopper capacity reached. Device cannot accept additional cards.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1823",
+   "source": "CardDispenserErrorCodeConstant.cs:133 (CardHopperFull)"
+  },
+  "CD_0104": {
+   "ErrorCode": "CD_0104",
+   "ErrorTitle": "Card present in transporter",
+   "ErrorDescription": "We are unable to dispense a card at this time.",
+   "TechnicalMessage": "Transport path sensor detected a card in transit. Transport path must be cleared before continuing.",
+   "detail": "ERROR",
+   "detailSource": "CardDispenserService.cs:1841",
+   "source": "CardDispenserErrorCodeConstant.cs:141 (CardPresentInTransporter)"
+  },
+  "CR_4000": {
+   "ErrorCode": "CR_4000",
+   "ErrorTitle": "Bad request",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "Invalid or malformed request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1482",
+   "source": "CardReaderErrorCodeConstant.cs:5 (BadRequest)"
+  },
+  "CR_5100": {
+   "ErrorCode": "CR_5100",
+   "ErrorTitle": "ChipReset Failed",
+   "ErrorDescription": "Unable to read the card. Please remove and reinsert the card.",
+   "TechnicalMessage": "Failed to reset the chip interface. The card may be unreadable, improperly inserted, or the reader encountered a hardware communication error.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1472",
+   "source": "CardReaderErrorCodeConstant.cs:13 (ChipResetFailed)"
+  },
+  "CR_5000": {
+   "ErrorCode": "CR_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "An unexpected exception occurred during card reader operation. Refer to application logs for detailed diagnostics.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1804",
+   "source": "CardReaderErrorCodeConstant.cs:21 (ExceptionOccurred)"
+  },
+  "CR_5400": {
+   "ErrorCode": "CR_5400",
+   "ErrorTitle": "Device not available",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "Card reader reported itself as unavailable or disconnected.",
+   "detail": null,
+   "detailSource": null,
+   "source": "CardReaderErrorCodeConstant.cs:29 (DeviceNotAvailable)"
+  },
+  "CR_5001": {
+   "ErrorCode": "CR_5001",
+   "ErrorTitle": "Service disposed",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "The card reader service instance has been disposed and can no longer process requests.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1492",
+   "source": "CardReaderErrorCodeConstant.cs:37 (Dispose)"
+  },
+  "CR_5200": {
+   "ErrorCode": "CR_5200",
+   "ErrorTitle": "FAILED",
+   "ErrorDescription": "We are unable to read your card. Please try again.",
+   "TechnicalMessage": "The card reader operation failed due to an internal processing or device communication error.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1502",
+   "source": "CardReaderErrorCodeConstant.cs:45 (Failed)"
+  },
+  "CR_5201": {
+   "ErrorCode": "CR_5201",
+   "ErrorTitle": "TIMEOUT",
+   "ErrorDescription": "Please insert, tap, or swipe your card again.",
+   "TechnicalMessage": "The card reader operation exceeded the configured timeout period before completion.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1512",
+   "source": "CardReaderErrorCodeConstant.cs:53 (Timeout)"
+  },
+  "CR_5202": {
+   "ErrorCode": "CR_5202",
+   "ErrorTitle": "BUSY",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "The card reader device is currently processing another request and cannot accept new operations.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1522",
+   "source": "CardReaderErrorCodeConstant.cs:61 (Busy)"
+  },
+  "CR_5203": {
+   "ErrorCode": "CR_5203",
+   "ErrorTitle": "NOT_CONNECTED",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "Unable to communicate with the card reader device. The device may be disconnected, powered off, or unavailable.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1532",
+   "source": "CardReaderErrorCodeConstant.cs:69 (NotConnected)"
+  },
+  "CR_5204": {
+   "ErrorCode": "CR_5204",
+   "ErrorTitle": "NOT_SUPPORT",
+   "ErrorDescription": "This card cannot be processed. Please use a different card.",
+   "TechnicalMessage": "The requested operation is not supported by the current card reader hardware, firmware, or configuration.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1543",
+   "source": "CardReaderErrorCodeConstant.cs:77 (NotSupport)"
+  },
+  "CR_5205": {
+   "ErrorCode": "CR_5205",
+   "ErrorTitle": "ALREADY_OPEN",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "The card reader device or communication channel has already been initialized and opened.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1554",
+   "source": "CardReaderErrorCodeConstant.cs:85 (AlreadyOpen)"
+  },
+  "CR_5206": {
+   "ErrorCode": "CR_5206",
+   "ErrorTitle": "INVALID_PARAM",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "One or more supplied parameters are invalid, missing, or outside the supported range.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1564",
+   "source": "CardReaderErrorCodeConstant.cs:93 (InvalidParam)"
+  },
+  "CR_5207": {
+   "ErrorCode": "CR_5207",
+   "ErrorTitle": "CANCEL_IO",
+   "ErrorDescription": "Your card transaction was cancelled.",
+   "TechnicalMessage": "The pending card reader I/O operation was cancelled before completion.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1574",
+   "source": "CardReaderErrorCodeConstant.cs:101 (CancelIo)"
+  },
+  "CR_5300": {
+   "ErrorCode": "CR_5300",
+   "ErrorTitle": "GENEMV_ERROR",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "A generic EMV processing error occurred during transaction execution.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1584",
+   "source": "CardReaderErrorCodeConstant.cs:109 (EmvError)"
+  },
+  "CR_5301": {
+   "ErrorCode": "CR_5301",
+   "ErrorTitle": "GENEMV_CANCEL",
+   "ErrorDescription": "Your transaction has been cancelled.",
+   "TechnicalMessage": "The EMV transaction was cancelled by the user, application, or terminal.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1594",
+   "source": "CardReaderErrorCodeConstant.cs:117 (EmvCancel)"
+  },
+  "CR_5302": {
+   "ErrorCode": "CR_5302",
+   "ErrorTitle": "GENEMV_INVALID_PARAM",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "Invalid EMV transaction parameters were supplied for processing.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1604",
+   "source": "CardReaderErrorCodeConstant.cs:125 (EmvInvalidParam)"
+  },
+  "CR_5303": {
+   "ErrorCode": "CR_5303",
+   "ErrorTitle": "GENEMV_INVALID_PASSWORD",
+   "ErrorDescription": "Incorrect PIN. Please try again.",
+   "TechnicalMessage": "PIN verification failed due to an invalid PIN entered by the cardholder.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1614",
+   "source": "CardReaderErrorCodeConstant.cs:133 (EmvInvalidPassword)"
+  },
+  "CR_5304": {
+   "ErrorCode": "CR_5304",
+   "ErrorTitle": "GENENV_DECLINED",
+   "ErrorDescription": "Your card was declined. Please use a different card or contact your card issuer.",
+   "TechnicalMessage": "The transaction was declined by the issuer, card rules, or terminal risk management.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1624",
+   "source": "CardReaderErrorCodeConstant.cs:141 (EmvDeclined)"
+  },
+  "CR_5305": {
+   "ErrorCode": "CR_5305",
+   "ErrorTitle": "GENENV_ARQC",
+   "ErrorDescription": "Please wait while your card is being authorized.",
+   "TechnicalMessage": "Authorization Request Cryptogram (ARQC) generated successfully and issuer authorization is required.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1634",
+   "source": "CardReaderErrorCodeConstant.cs:149 (EmvArqc)"
+  },
+  "CR_5306": {
+   "ErrorCode": "CR_5306",
+   "ErrorTitle": "GENENV_REJECT",
+   "ErrorDescription": "We are unable to process your card. Please use a different card.",
+   "TechnicalMessage": "The EMV transaction was rejected during terminal validation or issuer processing.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1644",
+   "source": "CardReaderErrorCodeConstant.cs:157 (EmvReject)"
+  },
+  "CR_5307": {
+   "ErrorCode": "CR_5307",
+   "ErrorTitle": "GENENV_REFERRAL",
+   "ErrorDescription": "We are unable to process your card at this time. Please use a different card.",
+   "TechnicalMessage": "The transaction requires issuer referral or manual authorization approval.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1654",
+   "source": "CardReaderErrorCodeConstant.cs:165 (EmvReferral)"
+  },
+  "CR_5308": {
+   "ErrorCode": "CR_5308",
+   "ErrorTitle": "GENENV_UNONLINE",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "Unable to establish online communication with the issuer host system.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1664",
+   "source": "CardReaderErrorCodeConstant.cs:173 (EmvUnableOnline)"
+  },
+  "CR_5309": {
+   "ErrorCode": "CR_5309",
+   "ErrorTitle": "GENENV_REVERSAL",
+   "ErrorDescription": "We are unable to complete your transaction. Please follow the on-screen instructions.",
+   "TechnicalMessage": "A transaction reversal is required to maintain transaction consistency following a processing failure.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1674",
+   "source": "CardReaderErrorCodeConstant.cs:181 (EmvReversal)"
+  },
+  "CR_5310": {
+   "ErrorCode": "CR_5310",
+   "ErrorTitle": "GENENV_CONFIRM",
+   "ErrorDescription": "Please confirm to continue.",
+   "TechnicalMessage": "Additional cardholder confirmation is required before transaction processing can continue.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1684",
+   "source": "CardReaderErrorCodeConstant.cs:189 (EmvConfirm)"
+  },
+  "CR_5311": {
+   "ErrorCode": "CR_5311",
+   "ErrorTitle": "GENENV_ADVICE",
+   "ErrorDescription": "Please wait while your transaction is being processed.",
+   "TechnicalMessage": "An EMV advice message must be transmitted to synchronize transaction status with the issuer.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1694",
+   "source": "CardReaderErrorCodeConstant.cs:197 (EmvAdvice)"
+  },
+  "CR_5312": {
+   "ErrorCode": "CR_5312",
+   "ErrorTitle": "GENENV_RDECLINE",
+   "ErrorDescription": "Your card was declined. Please use a different card or contact your card issuer.",
+   "TechnicalMessage": "The transaction was declined following issuer response or final EMV risk evaluation.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1704",
+   "source": "CardReaderErrorCodeConstant.cs:205 (EmvRDecline)"
+  },
+  "CR_5313": {
+   "ErrorCode": "CR_5313",
+   "ErrorTitle": "GENENV_INIT_VALUE",
+   "ErrorDescription": "Please wait while your card is being processed.",
+   "TechnicalMessage": "EMV initialization data has been loaded and transaction setup is in progress.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1714",
+   "source": "CardReaderErrorCodeConstant.cs:213 (EmvInitValue)"
+  },
+  "CR_5314": {
+   "ErrorCode": "CR_5314",
+   "ErrorTitle": "GENENV_NOINIT_VALUE",
+   "ErrorDescription": "We are unable to process your card at this time. Please try again.",
+   "TechnicalMessage": "Required EMV initialization data is missing or has not been configured.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1724",
+   "source": "CardReaderErrorCodeConstant.cs:221 (EmvNoInitValue)"
+  },
+  "CR_5315": {
+   "ErrorCode": "CR_5315",
+   "ErrorTitle": "GENENV_CONTINUE",
+   "ErrorDescription": "Please continue with the transaction.",
+   "TechnicalMessage": "The EMV transaction requires additional processing before completion.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1734",
+   "source": "CardReaderErrorCodeConstant.cs:229 (EmvContinue)"
+  },
+  "CR_5316": {
+   "ErrorCode": "CR_5316",
+   "ErrorTitle": "GENEMV_REQ_RETRY",
+   "ErrorDescription": "Please try your card again.",
+   "TechnicalMessage": "The EMV transaction should be retried due to a recoverable processing condition.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1744",
+   "source": "CardReaderErrorCodeConstant.cs:237 (EmvReqRetry)"
+  },
+  "CR_5317": {
+   "ErrorCode": "CR_5317",
+   "ErrorTitle": "GENEMV_REQ_AIDSELECT",
+   "ErrorDescription": "Please select an option to continue.",
+   "TechnicalMessage": "Application selection is required because multiple AIDs are available on the card.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1754",
+   "source": "CardReaderErrorCodeConstant.cs:245 (EmvReqAidSelect)"
+  },
+  "CR_5318": {
+   "ErrorCode": "CR_5318",
+   "ErrorTitle": "GENEMV_REQ_PASSWORD",
+   "ErrorDescription": "Please enter your PIN to continue.",
+   "TechnicalMessage": "Cardholder PIN entry is required to continue transaction processing.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1764",
+   "source": "CardReaderErrorCodeConstant.cs:253 (EmvReqPassword)"
+  },
+  "CR_5319": {
+   "ErrorCode": "CR_5319",
+   "ErrorTitle": "GENEMV_REQ_CONFIRM",
+   "ErrorDescription": "Please confirm to continue.",
+   "TechnicalMessage": "Cardholder confirmation is required before the transaction can proceed.",
+   "detail": "OK",
+   "detailSource": "CardReaderService.cs:1774",
+   "source": "CardReaderErrorCodeConstant.cs:261 (EmvReqConfirm)"
+  },
+  "CR_5320": {
+   "ErrorCode": "CR_5320",
+   "ErrorTitle": "CARD_ALREADY_INSERTED",
+   "ErrorDescription": "Your card is already inserted. Please continue.",
+   "TechnicalMessage": "A card is already present in the reader and must be removed before performing this operation.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1784",
+   "source": "CardReaderErrorCodeConstant.cs:269 (CARD_ALREADY_INSERTED)"
+  },
+  "CR_5321": {
+   "ErrorCode": "CR_5321",
+   "ErrorTitle": "CARD_ALREADY_LOCKED",
+   "ErrorDescription": "Please wait for further instructions.",
+   "TechnicalMessage": "The card is currently locked by the device and cannot be processed until it is released.",
+   "detail": "ERROR",
+   "detailSource": "CardReaderService.cs:1794",
+   "source": "CardReaderErrorCodeConstant.cs:277 (CARD_ALREADY_LOCKED)"
+  },
+  "CD_5200": {
+   "ErrorCode": "CD_5200",
+   "ErrorTitle": "FAILED",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cash dispenser operation failed to complete successfully.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1200",
+   "source": "CashDispenserErrorCodeConstant.cs:37 (Failed)"
+  },
+  "CD_5201": {
+   "ErrorCode": "CD_5201",
+   "ErrorTitle": "TIMEOUT",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cash dispenser did not respond within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1210",
+   "source": "CashDispenserErrorCodeConstant.cs:45 (Timeout)"
+  },
+  "CD_5202": {
+   "ErrorCode": "CD_5202",
+   "ErrorTitle": "BUSY",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cash dispenser is currently processing another request.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1220",
+   "source": "CashDispenserErrorCodeConstant.cs:53 (Busy)"
+  },
+  "CD_5203": {
+   "ErrorCode": "CD_5203",
+   "ErrorTitle": "LINE_DOWN",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Communication with the cash dispenser has been interrupted or lost.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1232",
+   "source": "CashDispenserErrorCodeConstant.cs:61 (LineDown)"
+  },
+  "CD_5204": {
+   "ErrorCode": "CD_5204",
+   "ErrorTitle": "OTHER",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cash dispenser returned an unspecified error condition.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1242",
+   "source": "CashDispenserErrorCodeConstant.cs:69 (Other)"
+  },
+  "CD_5205": {
+   "ErrorCode": "CD_5205",
+   "ErrorTitle": "NOTSUPPORT",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Requested operation is not supported by the cash dispenser or SDK.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1253",
+   "source": "CashDispenserErrorCodeConstant.cs:77 (NotSupported)"
+  },
+  "CD_5206": {
+   "ErrorCode": "CD_5206",
+   "ErrorTitle": "ALREADY_OPENED",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Communication port is already open and active.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1264",
+   "source": "CashDispenserErrorCodeConstant.cs:85 (AlreadyOpened)"
+  },
+  "CD_5207": {
+   "ErrorCode": "CD_5207",
+   "ErrorTitle": "INVALID_AMOUNT",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Requested dispense amount is invalid or outside supported limits.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1274",
+   "source": "CashDispenserErrorCodeConstant.cs:93 (InvalidAmount)"
+  },
+  "CD_5208": {
+   "ErrorCode": "CD_5208",
+   "ErrorTitle": "INVALID_DENOM",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Requested denomination combination cannot be fulfilled by the available cassettes.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1284",
+   "source": "CashDispenserErrorCodeConstant.cs:101 (InvalidDenomination)"
+  },
+  "CD_5209": {
+   "ErrorCode": "CD_5209",
+   "ErrorTitle": "LOW_BILL",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Insufficient notes available to fulfill the requested dispense amount.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1294",
+   "source": "CashDispenserErrorCodeConstant.cs:109 (LowBill)"
+  },
+  "CD_5210": {
+   "ErrorCode": "CD_5210",
+   "ErrorTitle": "INVALID_COUNTRY",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Currency or country configuration does not match the device configuration.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1304",
+   "source": "CashDispenserErrorCodeConstant.cs:117 (InvalidCountry)"
+  },
+  "CD_5211": {
+   "ErrorCode": "CD_5211",
+   "ErrorTitle": "INVALID_CSTCOUNT",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette note count is invalid, inconsistent, or outside expected range.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1314",
+   "source": "CashDispenserErrorCodeConstant.cs:125 (InvalidCassetteCount)"
+  },
+  "CD_5212": {
+   "ErrorCode": "CD_5212",
+   "ErrorTitle": "INVALID_DATA",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Device received invalid, corrupted, or unsupported data.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1325",
+   "source": "CashDispenserErrorCodeConstant.cs:133 (InvalidData)"
+  },
+  "CD_5213": {
+   "ErrorCode": "CD_5213",
+   "ErrorTitle": "OPENPORT_FAILED",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Failed to open communication port for the cash dispenser.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1335",
+   "source": "CashDispenserErrorCodeConstant.cs:141 (OpenPortFailed)"
+  },
+  "CD_5214": {
+   "ErrorCode": "CD_5214",
+   "ErrorTitle": "NOT_AUTHORIZED",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Operation rejected due to insufficient permissions or authorization failure.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1345",
+   "source": "CashDispenserErrorCodeConstant.cs:149 (NotAuthorized)"
+  },
+  "CD_5215": {
+   "ErrorCode": "CD_5215",
+   "ErrorTitle": "SECURE_SYNC_ERR",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Secure synchronization or authentication process failed.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1355",
+   "source": "CashDispenserErrorCodeConstant.cs:157 (SecureSyncError)"
+  },
+  "CD_5216": {
+   "ErrorCode": "CD_5216",
+   "ErrorTitle": "INVALID_DIP_SW",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Device DIP switch configuration does not match the expected settings.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1365",
+   "source": "CashDispenserErrorCodeConstant.cs:165 (InvalidDipSwitch)"
+  },
+  "CD_5217": {
+   "ErrorCode": "CD_5217",
+   "ErrorTitle": "EMPTY_CASSETTE",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Selected cassette contains no notes and cannot dispense cash.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1375",
+   "source": "CashDispenserErrorCodeConstant.cs:173 (EmptyCassette)"
+  },
+  "CD_5500": {
+   "ErrorCode": "CD_5500",
+   "ErrorTitle": "Cassette 1 removed",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette 1 is not installed or has been removed from the device.",
+   "detail": "REMOVED",
+   "detailSource": "CashDispenserService.cs:1385",
+   "source": "CashDispenserErrorCodeConstant.cs:181 (CassetteOneRemoved)"
+  },
+  "CD_5501": {
+   "ErrorCode": "CD_5501",
+   "ErrorTitle": "Cassette 2 removed",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette 2 is not installed or has been removed from the device.",
+   "detail": "REMOVED",
+   "detailSource": "CashDispenserService.cs:1395",
+   "source": "CashDispenserErrorCodeConstant.cs:189 (CassetteTwoRemoved)"
+  },
+  "CD_5502": {
+   "ErrorCode": "CD_5502",
+   "ErrorTitle": "Cassette 3 removed",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette 3 is not installed or has been removed from the device.",
+   "detail": "REMOVED",
+   "detailSource": "CashDispenserService.cs:1405",
+   "source": "CashDispenserErrorCodeConstant.cs:197 (CassetteThreeRemoved)"
+  },
+  "CD_5503": {
+   "ErrorCode": "CD_5503",
+   "ErrorTitle": "Cassette 4 removed",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette 4 is not installed or has been removed from the device.",
+   "detail": "REMOVED",
+   "detailSource": "CashDispenserService.cs:1415",
+   "source": "CashDispenserErrorCodeConstant.cs:205 (CassetteFourRemoved)"
+  },
+  "CD_5504": {
+   "ErrorCode": "CD_5504",
+   "ErrorTitle": "Cassette 5 removed",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette 5 is not installed or has been removed from the device.",
+   "detail": "REMOVED",
+   "detailSource": "CashDispenserService.cs:1425",
+   "source": "CashDispenserErrorCodeConstant.cs:213 (CassetteFiveRemoved)"
+  },
+  "CD_5505": {
+   "ErrorCode": "CD_5505",
+   "ErrorTitle": "Cassette 6 removed",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cassette 6 is not installed or has been removed from the device.",
+   "detail": "REMOVED",
+   "detailSource": "CashDispenserService.cs:1435",
+   "source": "CashDispenserErrorCodeConstant.cs:221 (CassetteSixRemoved)"
+  },
+  "CD_5300": {
+   "ErrorCode": "CD_5300",
+   "ErrorTitle": "Partial dispense",
+   "ErrorDescription": "Only part of your requested cash was dispensed. Please collect your cash and follow the on-screen instructions.",
+   "TechnicalMessage": "Requested amount could not be fully dispensed. Partial cash dispense occurred.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1445",
+   "source": "CashDispenserErrorCodeConstant.cs:229 (PartialDispense)"
+  },
+  "CD_5301": {
+   "ErrorCode": "CD_5301",
+   "ErrorTitle": "No dispense",
+   "ErrorDescription": "We were unable to dispense your cash. No cash was dispensed.",
+   "TechnicalMessage": "Requested amount could not be dispensed. No cash was dispensed.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1181",
+   "source": "CashDispenserErrorCodeConstant.cs:237 (NoDispense)"
+  },
+  "CD_5218": {
+   "ErrorCode": "CD_5218",
+   "ErrorTitle": "UNSOLICITED_DISPENSE",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cash dispense detected without a corresponding dispense request from the application.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1465",
+   "source": "CashDispenserErrorCodeConstant.cs:245 (UnsolicitedDispense)"
+  },
+  "CD_5219": {
+   "ErrorCode": "CD_5219",
+   "ErrorTitle": "DEVICE_JAMMED",
+   "ErrorDescription": "We are unable to dispense the cash at this time.",
+   "TechnicalMessage": "Cash dispenser reports a jam. Notes cannot be moved until the jam is cleared.",
+   "detail": "ERROR",
+   "detailSource": "CashDispenserService.cs:1455",
+   "source": "CashDispenserErrorCodeConstant.cs:253 (DeviceJammed)"
+  },
+  "CM_5000": {
+   "ErrorCode": "CM_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "Exception occurred while operating CashManager.",
+   "TechnicalMessage": "An unexpected exception occurred during CashManager operation. Refer to application logs for detailed diagnostics.",
+   "detail": "ERROR",
+   "detailSource": "CassetteInfoService.cs:3174",
+   "source": "CashManagerErrorCodeConstant.cs:5 (ExceptionOccured)"
+  },
+  "CM_4000": {
+   "ErrorCode": "CM_4000",
+   "ErrorTitle": "Bad Request",
+   "ErrorDescription": "Invalid CashManager request.",
+   "TechnicalMessage": "The request payload is invalid, malformed, or does not meet the required contract specifications.",
+   "detail": "ERROR",
+   "detailSource": "CassetteInfoService.cs:3126",
+   "source": "CashManagerErrorCodeConstant.cs:13 (BadRequest)"
+  },
+  "CM_4040": {
+   "ErrorCode": "CM_4040",
+   "ErrorTitle": "Not Found",
+   "ErrorDescription": "Requested cassette/cash data was not found.",
+   "TechnicalMessage": "The requested resource could not be located in the CashManager data store.",
+   "detail": "ERROR",
+   "detailSource": "CassetteInfoService.cs:3138",
+   "source": "CashManagerErrorCodeConstant.cs:21 (NotFound)"
+  },
+  "CM_4500": {
+   "ErrorCode": "CM_4500",
+   "ErrorTitle": "Disposed",
+   "ErrorDescription": "Attempted CashManager operation after the service was disposed.",
+   "TechnicalMessage": "The CashManager service instance has already been disposed and can no longer process requests.",
+   "detail": "ERROR",
+   "detailSource": "CassetteInfoService.cs:3150",
+   "source": "CashManagerErrorCodeConstant.cs:29 (Dispose)"
+  },
+  "CM_4600": {
+   "ErrorCode": "CM_4600",
+   "ErrorTitle": "File Not Found",
+   "ErrorDescription": "CashManager data file was not found.",
+   "TechnicalMessage": "The required CashManager data file could not be found at the configured file system location.",
+   "detail": "ERROR",
+   "detailSource": "CassetteInfoService.cs:3162",
+   "source": "CashManagerErrorCodeConstant.cs:37 (FileNotFound)"
+  },
+  "0000": {
+   "ErrorCode": "0000",
+   "ErrorTitle": "Success",
+   "ErrorDescription": "Operation completed successfully.",
+   "TechnicalMessage": "Operation completed successfully.",
+   "detail": null,
+   "detailSource": null,
+   "source": "CommonErrorCodeConstant.cs:5 (Success)"
+  },
+  "HC_4000": {
+   "ErrorCode": "HC_4000",
+   "ErrorTitle": "Bad request",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Invalid or malformed host communication request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2199",
+   "source": "HostCommunicationErrorCodeConstant.cs:5 (BadRequest)"
+  },
+  "HC_5000": {
+   "ErrorCode": "HC_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Unhandled exception occurred while processing the host communication operation.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2239",
+   "source": "HostCommunicationErrorCodeConstant.cs:13 (ExceptionOccurred)"
+  },
+  "HC_5001": {
+   "ErrorCode": "HC_5001",
+   "ErrorTitle": "Service disposed",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Operation attempted on a disposed host communication service instance.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2209",
+   "source": "HostCommunicationErrorCodeConstant.cs:21 (Dispose)"
+  },
+  "HC_5200": {
+   "ErrorCode": "HC_5200",
+   "ErrorTitle": "FAILED",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Host communication operation failed to complete successfully.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2219",
+   "source": "HostCommunicationErrorCodeConstant.cs:29 (Failed)"
+  },
+  "HC_5201": {
+   "ErrorCode": "HC_5201",
+   "ErrorTitle": "TIMEOUT",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Host did not respond within the configured timeout period.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:37 (Timeout)"
+  },
+  "HC_5202": {
+   "ErrorCode": "HC_5202",
+   "ErrorTitle": "BUSY",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Host communication service is currently processing another request and cannot accept a new operation.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:45 (Busy)"
+  },
+  "HC_5203": {
+   "ErrorCode": "HC_5203",
+   "ErrorTitle": "NOT_CONNECTED",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Unable to communicate with the host system. The network connection may be unavailable, interrupted, or unreachable.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:53 (NotConnected)"
+  },
+  "HC_5204": {
+   "ErrorCode": "HC_5204",
+   "ErrorTitle": "NOT_SUPPORT",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "Requested operation is not supported by the current host communication configuration, protocol, or SDK.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:61 (NotSupport)"
+  },
+  "HC_5206": {
+   "ErrorCode": "HC_5206",
+   "ErrorTitle": "INVALID_PARAM",
+   "ErrorDescription": "We are unable to process your transaction at this time. Please try again.",
+   "TechnicalMessage": "One or more supplied parameters are invalid, missing, or outside the supported range.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:69 (InvalidParam)"
+  },
+  "HC_5207": {
+   "ErrorCode": "HC_5207",
+   "ErrorTitle": "CANCEL_IO",
+   "ErrorDescription": "Your transaction was cancelled.",
+   "TechnicalMessage": "The pending host communication I/O operation was cancelled before completion.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:77 (CancelIo)"
+  },
+  "HC_5210": {
+   "ErrorCode": "HC_5210",
+   "ErrorTitle": "Download configuration failed",
+   "ErrorDescription": "The service is currently unavailable. Please try again later.",
+   "TechnicalMessage": "Failed to download configuration from the host due to a network, service, response, or processing error.",
+   "detail": null,
+   "detailSource": null,
+   "source": "HostCommunicationErrorCodeConstant.cs:85 (DownloadConfigurationFailed)"
+  },
+  "HC_5211": {
+   "ErrorCode": "HC_5211",
+   "ErrorTitle": "Transaction Cancelled",
+   "ErrorDescription": "Your transaction has been cancelled.",
+   "TechnicalMessage": "Transaction options (DCC / surcharge) could not be obtained from the host or the host returned an invalid offer.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:1700",
+   "source": "HostCommunicationErrorCodeConstant.cs:93 (TransactionOptionFailed)"
+  },
+  "IC_4000": {
+   "ErrorCode": "IC_4000",
+   "ErrorTitle": "Bad request",
+   "ErrorDescription": "Unable to process the indicator request. Please try again.",
+   "TechnicalMessage": "Invalid or malformed indicator request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:681",
+   "source": "IndicatorErrorCodeConstant.cs:5 (BadRequest)"
+  },
+  "IC_5001": {
+   "ErrorCode": "IC_5001",
+   "ErrorTitle": "Service disposed",
+   "ErrorDescription": "The indicator service is currently unavailable. Please try again later.",
+   "TechnicalMessage": "Operation attempted on a disposed indicator service instance.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:691",
+   "source": "IndicatorErrorCodeConstant.cs:13 (Dispose)"
+  },
+  "IC_5000": {
+   "ErrorCode": "IC_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "An unexpected indicator error occurred. Please try again.",
+   "TechnicalMessage": "Unhandled exception occurred while processing the indicator operation.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:701",
+   "source": "IndicatorErrorCodeConstant.cs:21 (ExceptionOccured)"
+  },
+  "IC_5200": {
+   "ErrorCode": "IC_5200",
+   "ErrorTitle": "Operation failed",
+   "ErrorDescription": "Unable to update the indicator. Please try again.",
+   "TechnicalMessage": "Indicator operation failed to complete successfully.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:711",
+   "source": "IndicatorErrorCodeConstant.cs:29 (Failed)"
+  },
+  "IC_5201": {
+   "ErrorCode": "IC_5201",
+   "ErrorTitle": "Timeout",
+   "ErrorDescription": "The indicator took too long to respond. Please try again.",
+   "TechnicalMessage": "Indicator device did not respond within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:721",
+   "source": "IndicatorErrorCodeConstant.cs:37 (Timeout)"
+  },
+  "IC_5202": {
+   "ErrorCode": "IC_5202",
+   "ErrorTitle": "Device busy",
+   "ErrorDescription": "The indicator is busy. Please wait a moment and try again.",
+   "TechnicalMessage": "Indicator device is currently processing another request and cannot accept a new operation.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:731",
+   "source": "IndicatorErrorCodeConstant.cs:45 (Busy)"
+  },
+  "IC_5203": {
+   "ErrorCode": "IC_5203",
+   "ErrorTitle": "Device not connected",
+   "ErrorDescription": "Unable to connect to the indicator. Please try again later.",
+   "TechnicalMessage": "Unable to communicate with the indicator device. The device may be disconnected, powered off, or unavailable.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:741",
+   "source": "IndicatorErrorCodeConstant.cs:53 (NotConnected)"
+  },
+  "IC_5204": {
+   "ErrorCode": "IC_5204",
+   "ErrorTitle": "Not supported",
+   "ErrorDescription": "This indicator function is not available on this kiosk.",
+   "TechnicalMessage": "Requested operation is not supported by the current indicator hardware, firmware, SDK, or configuration.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:751",
+   "source": "IndicatorErrorCodeConstant.cs:61 (NotSupport)"
+  },
+  "IC_5205": {
+   "ErrorCode": "IC_5205",
+   "ErrorTitle": "Already open",
+   "ErrorDescription": "The indicator is already active. Please wait and try again.",
+   "TechnicalMessage": "Indicator device or communication session is already opened and active.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:761",
+   "source": "IndicatorErrorCodeConstant.cs:69 (AlreadyOpen)"
+  },
+  "IC_5206": {
+   "ErrorCode": "IC_5206",
+   "ErrorTitle": "Invalid ID",
+   "ErrorDescription": "Unable to process the indicator request due to an invalid configuration.",
+   "TechnicalMessage": "Invalid indicator ID was supplied. The specified indicator could not be found or is outside the supported range.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:771",
+   "source": "IndicatorErrorCodeConstant.cs:77 (InvalidId)"
+  },
+  "IC_5207": {
+   "ErrorCode": "IC_5207",
+   "ErrorTitle": "Invalid name",
+   "ErrorDescription": "Unable to process the indicator request due to an invalid configuration.",
+   "TechnicalMessage": "Invalid indicator name was supplied. The specified indicator name is missing, unknown, or unsupported.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:781",
+   "source": "IndicatorErrorCodeConstant.cs:85 (InvalidName)"
+  },
+  "IC_5208": {
+   "ErrorCode": "IC_5208",
+   "ErrorTitle": "Invalid parameter",
+   "ErrorDescription": "Invalid indicator request details were provided. Please try again.",
+   "TechnicalMessage": "One or more supplied indicator parameters are invalid, missing, or outside the supported range.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:791",
+   "source": "IndicatorErrorCodeConstant.cs:93 (InvalidParam)"
+  },
+  "IC_5209": {
+   "ErrorCode": "IC_5209",
+   "ErrorTitle": "I/O canceled",
+   "ErrorDescription": "The indicator operation was cancelled. Please try again.",
+   "TechnicalMessage": "The pending indicator I/O operation was cancelled before completion.",
+   "detail": "ERROR",
+   "detailSource": "IndicatorService.cs:801",
+   "source": "IndicatorErrorCodeConstant.cs:101 (CancelIo)"
+  },
+  "PP_5000": {
+   "ErrorCode": "PP_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "Unable to process your PIN. Please try again.",
+   "TechnicalMessage": "Unhandled exception occurred while processing the PIN pad operation.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2170",
+   "source": "PinPadErrorCodeConstant.cs:5 (ExceptionOccured)"
+  },
+  "PP_5400": {
+   "ErrorCode": "PP_5400",
+   "ErrorTitle": "Device not available",
+   "ErrorDescription": "The PIN pad is currently unavailable. Please try again later.",
+   "TechnicalMessage": "PIN pad is not available. Either it is not enabled for this ATM model in atmmodel.json (BxHelper.IsPinpadEnabled is false), so the vendor SDK object was never created and no command was sent to the hardware, or the PIN pad reported itself as unavailable or disconnected.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2229",
+   "source": "PinPadErrorCodeConstant.cs:13 (DeviceNotAvailable)"
+  },
+  "PP_4000": {
+   "ErrorCode": "PP_4000",
+   "ErrorTitle": "Bad Request",
+   "ErrorDescription": "Unable to process the PIN pad request. Please try again.",
+   "TechnicalMessage": "Invalid or malformed PIN pad request. Input validation failed.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:28 (BadRequest)"
+  },
+  "PP_5200": {
+   "ErrorCode": "PP_5200",
+   "ErrorTitle": "FAILED",
+   "ErrorDescription": "Unable to process your PIN. Please try again.",
+   "TechnicalMessage": "PIN pad operation failed to complete successfully.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2071",
+   "source": "PinPadErrorCodeConstant.cs:36 (FAILED)"
+  },
+  "PP_5201": {
+   "ErrorCode": "PP_5201",
+   "ErrorTitle": "TIMEOUT",
+   "ErrorDescription": "PIN entry timed out. Please try again.",
+   "TechnicalMessage": "PIN pad did not return a response within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2080",
+   "source": "PinPadErrorCodeConstant.cs:44 (TIMEOUT)"
+  },
+  "PP_5202": {
+   "ErrorCode": "PP_5202",
+   "ErrorTitle": "BUSY",
+   "ErrorDescription": "The PIN pad is busy. Please wait a moment and try again.",
+   "TechnicalMessage": "PIN pad is currently processing another request and cannot accept a new operation.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2089",
+   "source": "PinPadErrorCodeConstant.cs:52 (BUSY)"
+  },
+  "PP_5203": {
+   "ErrorCode": "PP_5203",
+   "ErrorTitle": "LINEDOWN",
+   "ErrorDescription": "Unable to communicate with the PIN pad. Please try again later.",
+   "TechnicalMessage": "Communication with the PIN pad has been interrupted, lost, or is currently unavailable.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2098",
+   "source": "PinPadErrorCodeConstant.cs:60 (LINEDOWN)"
+  },
+  "PP_5204": {
+   "ErrorCode": "PP_5204",
+   "ErrorTitle": "OTHER",
+   "ErrorDescription": "An unexpected error occurred. Please try again.",
+   "TechnicalMessage": "PIN pad returned an unspecified or unmapped error condition.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2107",
+   "source": "PinPadErrorCodeConstant.cs:68 (OTHER)"
+  },
+  "PP_5205": {
+   "ErrorCode": "PP_5205",
+   "ErrorTitle": "NOTSUPPORT",
+   "ErrorDescription": "This feature is not supported on this kiosk.",
+   "TechnicalMessage": "Requested operation is not supported by the current PIN pad hardware, firmware, SDK, or configuration.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2116",
+   "source": "PinPadErrorCodeConstant.cs:76 (NOTSUPPORT)"
+  },
+  "PP_5206": {
+   "ErrorCode": "PP_5206",
+   "ErrorTitle": "UNKNOWN",
+   "ErrorDescription": "An unknown PIN pad error occurred. Please try again.",
+   "TechnicalMessage": "PIN pad returned an unknown response code that could not be mapped to a known error.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:84 (UNKNOWN)"
+  },
+  "PP_5207": {
+   "ErrorCode": "PP_5207",
+   "ErrorTitle": "ALREADY_OPENED",
+   "ErrorDescription": "The PIN pad is already active. Please continue.",
+   "TechnicalMessage": "PIN pad device or communication session is already opened and active.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2125",
+   "source": "PinPadErrorCodeConstant.cs:92 (ALREADY_OPENED)"
+  },
+  "PP_5208": {
+   "ErrorCode": "PP_5208",
+   "ErrorTitle": "INVALID_KEYMODE",
+   "ErrorDescription": "The PIN pad is not configured correctly. Please contact the store attendant.",
+   "TechnicalMessage": "Invalid key mode was supplied for the PIN pad key management or encryption operation.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:100 (INVALID_KEYMODE)"
+  },
+  "PP_5209": {
+   "ErrorCode": "PP_5209",
+   "ErrorTitle": "INVALID_KEYINDEX",
+   "ErrorDescription": "The PIN pad security configuration is invalid. Please contact the store attendant.",
+   "TechnicalMessage": "Invalid key index was supplied. The specified key slot is missing, invalid, or outside the supported range.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:108 (INVALID_KEYINDEX)"
+  },
+  "PP_5210": {
+   "ErrorCode": "PP_5210",
+   "ErrorTitle": "INVALID_PACKET",
+   "ErrorDescription": "Unable to process the PIN pad request. Please try again.",
+   "TechnicalMessage": "Invalid or malformed packet received by the PIN pad during command processing.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:116 (INVALID_PACKET)"
+  },
+  "PP_5211": {
+   "ErrorCode": "PP_5211",
+   "ErrorTitle": "ENCRYPT_CANCELED",
+   "ErrorDescription": "PIN processing was cancelled. Please try again.",
+   "TechnicalMessage": "PIN encryption operation was cancelled before completion.",
+   "detail": "ERROR",
+   "detailSource": "PinPadService.cs:879",
+   "source": "PinPadErrorCodeConstant.cs:124 (ENCRYPT_CANCELED)"
+  },
+  "PP_5212": {
+   "ErrorCode": "PP_5212",
+   "ErrorTitle": "INVALID_DATA",
+   "ErrorDescription": "Invalid PIN entered. Please try again.",
+   "TechnicalMessage": "Invalid data was supplied to the PIN pad. The input data may be empty, malformed, or unsupported.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2134",
+   "source": "PinPadErrorCodeConstant.cs:132 (INVALID_DATA)"
+  },
+  "PP_5213": {
+   "ErrorCode": "PP_5213",
+   "ErrorTitle": "INVALID_INPUTPART",
+   "ErrorDescription": "Unable to process the PIN entry request. Please try again.",
+   "TechnicalMessage": "Invalid input part was supplied for PIN pad processing. The requested input part is not valid for the current operation.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:140 (INVALID_INPUTPART)"
+  },
+  "PP_5214": {
+   "ErrorCode": "PP_5214",
+   "ErrorTitle": "INVALID_INPUTTYPE",
+   "ErrorDescription": "The selected PIN input method is not supported.",
+   "TechnicalMessage": "Invalid input type was supplied. The input type is not supported for the requested PIN pad operation.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:148 (INVALID_INPUTTYPE)"
+  },
+  "PP_5300": {
+   "ErrorCode": "PP_5300",
+   "ErrorTitle": "NEED_CHG_PW",
+   "ErrorDescription": "Please change your PIN to continue.",
+   "TechnicalMessage": "PIN pad requires password change before the requested operation can continue.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2143",
+   "source": "PinPadErrorCodeConstant.cs:156 (NEED_CHG_PW)"
+  },
+  "PP_5301": {
+   "ErrorCode": "PP_5301",
+   "ErrorTitle": "NO_TRANMIT_KEY",
+   "ErrorDescription": "The required PIN encryption key is unavailable. Please contact the store attendant.",
+   "TechnicalMessage": "Required transmit key is missing or not loaded in the PIN pad.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:165 (NO_TRANMIT_KEY)"
+  },
+  "PP_5302": {
+   "ErrorCode": "PP_5302",
+   "ErrorTitle": "NEED_FIX",
+   "ErrorDescription": "The PIN pad is temporarily unavailable. Please try again later.",
+   "TechnicalMessage": "PIN pad requires maintenance, repair, or administrative correction before operation can continue.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2152",
+   "source": "PinPadErrorCodeConstant.cs:173 (NEED_FIX)"
+  },
+  "PP_5303": {
+   "ErrorCode": "PP_5303",
+   "ErrorTitle": "NOT_SECURE_MODE",
+   "ErrorDescription": "The PIN pad is not in secure mode. This transaction cannot continue.",
+   "TechnicalMessage": "PIN pad is not operating in secure mode. Secure operations cannot be performed until secure mode is enabled.",
+   "detail": "ERROR",
+   "detailSource": "PinPadService.cs:838",
+   "source": "PinPadErrorCodeConstant.cs:182 (NOT_SECURE_MODE)"
+  },
+  "PP_5304": {
+   "ErrorCode": "PP_5304",
+   "ErrorTitle": "INVALID_PW",
+   "ErrorDescription": "The entered password is incorrect. Please try again.",
+   "TechnicalMessage": "Invalid password was entered or supplied for the PIN pad security operation.",
+   "detail": "ERROR",
+   "detailSource": "PinPadService.cs:848",
+   "source": "PinPadErrorCodeConstant.cs:190 (INVALID_PW)"
+  },
+  "PP_5305": {
+   "ErrorCode": "PP_5305",
+   "ErrorTitle": "WAIT_30_SECONDS",
+   "ErrorDescription": "Please wait 30 seconds before trying again.",
+   "TechnicalMessage": "PIN pad requires a 30-second wait period before the next security or password operation can be attempted.",
+   "detail": "ERROR",
+   "detailSource": "PinPadService.cs:858",
+   "source": "PinPadErrorCodeConstant.cs:198 (WAIT_30_SECONDS)"
+  },
+  "PP_5306": {
+   "ErrorCode": "PP_5306",
+   "ErrorTitle": "ENTER_PW1",
+   "ErrorDescription": "Please enter the first password to continue.",
+   "TechnicalMessage": "PIN pad is waiting for the first password entry step.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:206 (ENTER_PW1)"
+  },
+  "PP_5307": {
+   "ErrorCode": "PP_5307",
+   "ErrorTitle": "ENTER_PW2",
+   "ErrorDescription": "Please enter the second password to continue.",
+   "TechnicalMessage": "PIN pad is waiting for the second password entry step.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:214 (ENTER_PW2)"
+  },
+  "PP_5308": {
+   "ErrorCode": "PP_5308",
+   "ErrorTitle": "Success",
+   "ErrorDescription": "Enter your new PIN.",
+   "TechnicalMessage": "PIN pad is waiting for a new password entry.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:222 (ENTER_NEW_PW)"
+  },
+  "PP_5309": {
+   "ErrorCode": "PP_5309",
+   "ErrorTitle": "Success",
+   "ErrorDescription": "Please confirm your PIN.",
+   "TechnicalMessage": "PIN pad is waiting for new password verification.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:230 (VERIFY_NEW_PW)"
+  },
+  "PP_5310": {
+   "ErrorCode": "PP_5310",
+   "ErrorTitle": "Success",
+   "ErrorDescription": "Enter the master key to continue.",
+   "TechnicalMessage": "PIN pad is waiting for master key entry.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:238 (ENTER_MASTERKEY)"
+  },
+  "PP_5311": {
+   "ErrorCode": "PP_5311",
+   "ErrorTitle": "VERIFY_MASTERKEY",
+   "ErrorDescription": "Please re-enter the master key to confirm it.",
+   "TechnicalMessage": "PIN pad is waiting for master key verification.",
+   "detail": null,
+   "detailSource": null,
+   "source": "PinPadErrorCodeConstant.cs:246 (VERIFY_MASTERKEY)"
+  },
+  "PP_5312": {
+   "ErrorCode": "PP_5312",
+   "ErrorTitle": "INVALID_PIN",
+   "ErrorDescription": "Invalid PIN. Please enter a 4-digit PIN.",
+   "TechnicalMessage": "Invalid PIN was entered or PIN verification failed.",
+   "detail": "ERROR",
+   "detailSource": "HostCommunicationService.cs:2161",
+   "source": "PinPadErrorCodeConstant.cs:254 (INVALID_PIN)"
+  },
+  "PP_5313": {
+   "ErrorCode": "PP_5313",
+   "ErrorTitle": "NO_MASTER_KEY",
+   "ErrorDescription": "The PIN pad is not ready to accept PINs.",
+   "TechnicalMessage": "OnGotPinBlock returned INVALID_PACKET (-13). The PIN pad has no master key loaded, so it cannot build a PIN block and the customer was never able to enter a PIN. Load the master key (EnterMasterKey) before enabling PIN entry.",
+   "detail": "ERROR",
+   "detailSource": "PinPadService.cs:888",
+   "source": "PinPadErrorCodeConstant.cs:262 (NO_MASTER_KEY)"
+  },
+  "RP_4000": {
+   "ErrorCode": "RP_4000",
+   "ErrorTitle": "Bad Request",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Invalid or malformed receipt printer request. Input validation failed.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2089",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:5 (BadRequest)"
+  },
+  "RP_5000": {
+   "ErrorCode": "RP_5000",
+   "ErrorTitle": "Exception occurred",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Unhandled exception occurred while processing the receipt printer operation.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2302",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:13 (ExceptionOccured)"
+  },
+  "RP_5200": {
+   "ErrorCode": "RP_5200",
+   "ErrorTitle": "FAILED",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer operation failed to complete successfully.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2099",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:21 (FAILED)"
+  },
+  "RP_5201": {
+   "ErrorCode": "RP_5201",
+   "ErrorTitle": "TIMEOUT",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer did not respond within the configured timeout period.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2109",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:29 (TIMEOUT)"
+  },
+  "RP_5202": {
+   "ErrorCode": "RP_5202",
+   "ErrorTitle": "BUSY",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer is currently processing another print request and cannot accept a new operation.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2119",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:37 (BUSY)"
+  },
+  "RP_5203": {
+   "ErrorCode": "RP_5203",
+   "ErrorTitle": "NOT_CONNECTED",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Unable to communicate with the receipt printer. The device may be disconnected, powered off, or unavailable.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2129",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:45 (NOT_CONNECTED)"
+  },
+  "RP_5204": {
+   "ErrorCode": "RP_5204",
+   "ErrorTitle": "NOT_SUPPORT",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Requested operation is not supported by the current receipt printer hardware, firmware, SDK, or configuration.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2140",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:53 (NOT_SUPPORT)"
+  },
+  "RP_5205": {
+   "ErrorCode": "RP_5205",
+   "ErrorTitle": "ALREADY_OPEN",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer device or communication session is already opened and active.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2151",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:61 (ALREADY_OPEN)"
+  },
+  "RP_5206": {
+   "ErrorCode": "RP_5206",
+   "ErrorTitle": "INVALID_PARAM",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "One or more supplied receipt printer parameters are invalid, missing, or outside the supported range.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2161",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:69 (INVALID_PARAM)"
+  },
+  "RP_5207": {
+   "ErrorCode": "RP_5207",
+   "ErrorTitle": "CANCEL_IO",
+   "ErrorDescription": "Receipt printing was cancelled.",
+   "TechnicalMessage": "The pending receipt printer I/O operation was cancelled before completion.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2171",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:77 (CANCEL_IO)"
+  },
+  "RP_5301": {
+   "ErrorCode": "RP_5301",
+   "ErrorTitle": "TOO_BIG_IMAGE",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Image size exceeds the maximum supported printable image size.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2181",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:85 (TOO_BIG_IMAGE)"
+  },
+  "RP_5302": {
+   "ErrorCode": "RP_5302",
+   "ErrorTitle": "NOT_SUPPORT_WIDTH",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Image or print content width exceeds the receipt printer's supported printable width.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2191",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:93 (NOT_SUPPORT_WIDTH)"
+  },
+  "RP_5303": {
+   "ErrorCode": "RP_5303",
+   "ErrorTitle": "NOT_SUPPORT_HEIGHT",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Image or print content height exceeds the receipt printer's supported printable height.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2201",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:101 (NOT_SUPPORT_HEIGHT)"
+  },
+  "RP_3023": {
+   "ErrorCode": "RP_3023",
+   "ErrorTitle": "SDK not support",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Requested feature or operation is not supported by the installed receipt printer SDK version.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2221",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:109 (SDK_NOT_SUPPORT)"
+  },
+  "RP_5400": {
+   "ErrorCode": "RP_5400",
+   "ErrorTitle": "PRINTER_OFFLINE",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer status indicates offline. Printing cannot continue until the printer is online.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2211",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:117 (STATUS_OFFLINE)"
+  },
+  "RP_5401": {
+   "ErrorCode": "RP_5401",
+   "ErrorTitle": "PAPER_OUT",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer is out of paper. Paper must be loaded before printing can continue.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2231",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:125 (STATUS_PAPER_OUT)"
+  },
+  "RP_5402": {
+   "ErrorCode": "RP_5402",
+   "ErrorTitle": "PAPER_NEAR_END",
+   "ErrorDescription": "Please wait while your receipt is being printed.",
+   "TechnicalMessage": "Receipt printer paper is near end. Paper should be replaced soon.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2241",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:133 (STATUS_PAPER_NEAR_END)"
+  },
+  "RP_5403": {
+   "ErrorCode": "RP_5403",
+   "ErrorTitle": "COVER_OPEN",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer cover is open. The cover must be closed before printing can continue.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2251",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:141 (STATUS_COVER_OPEN)"
+  },
+  "RP_5404": {
+   "ErrorCode": "RP_5404",
+   "ErrorTitle": "PAPER_JAM",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer detected a paper jam. The jam must be cleared before printing can continue.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2261",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:149 (STATUS_PAPER_JAM)"
+  },
+  "RP_5405": {
+   "ErrorCode": "RP_5405",
+   "ErrorTitle": "CUTTER_ERROR",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer cutter reported an error or failed to complete the cut operation.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2271",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:157 (STATUS_CUTTER_ERROR)"
+  },
+  "RP_5406": {
+   "ErrorCode": "RP_5406",
+   "ErrorTitle": "PAPER_LOAD_REQUIRED",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer requires paper to be loaded before the requested operation can continue.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2281",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:165 (STATUS_PAPER_LOAD)"
+  },
+  "RP_5407": {
+   "ErrorCode": "RP_5407",
+   "ErrorTitle": "VENDOR_ERRORCODE_PRESENT",
+   "ErrorDescription": "We are unable to print your receipt now.",
+   "TechnicalMessage": "Receipt printer returned a vendor-specific error code. Refer to vendor diagnostics for details.",
+   "detail": "ERROR",
+   "detailSource": "ReceiptPrinterService.cs:2291",
+   "source": "ReceiptPrinterErrorCodeConstant.cs:173 (STATUS_VENDOR_ERRORCODE)"
+  },
+  "SE_4000": {
+   "ErrorCode": "SE_4000",
+   "ErrorTitle": "No Dongle",
+   "ErrorDescription": "No Sentry dongle is connected. Please connect the dongle and try again.",
+   "TechnicalMessage": "No Sentry dongle is available or detected.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:107",
+   "source": "SentryErrorCodeConstant.cs:5 (NoDongle)"
+  },
+  "SE_4001": {
+   "ErrorCode": "SE_4001",
+   "ErrorTitle": "Unlicensed Dongle",
+   "ErrorDescription": "The connected dongle is not licensed for use.",
+   "TechnicalMessage": "The connected Sentry dongle is not licensed to use the Sentry SDK.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:120",
+   "source": "SentryErrorCodeConstant.cs:13 (UnlicensedDongle)"
+  },
+  "SE_4002": {
+   "ErrorCode": "SE_4002",
+   "ErrorTitle": "Unauthorized Dongle",
+   "ErrorDescription": "The connected dongle is not authorized for this application.",
+   "TechnicalMessage": "The connected Sentry dongle is not authorized to use this SDK variant.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:134",
+   "source": "SentryErrorCodeConstant.cs:21 (UnauthorizedDongle)"
+  },
+  "SE_4003": {
+   "ErrorCode": "SE_4003",
+   "ErrorTitle": "No Pairing Codes",
+   "ErrorDescription": "No pairing codes were found on the connected dongle.",
+   "TechnicalMessage": "No pairing codes were found on any connected Sentry dongle.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:148",
+   "source": "SentryErrorCodeConstant.cs:29 (NoPairingCodes)"
+  },
+  "SE_4004": {
+   "ErrorCode": "SE_4004",
+   "ErrorTitle": "Pairing Code Storage Full",
+   "ErrorDescription": "The dongle has reached its maximum pairing code capacity.",
+   "TechnicalMessage": "All connected Sentry dongles have reached their maximum pairing code count.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:162",
+   "source": "SentryErrorCodeConstant.cs:37 (FullPairingCodeStorage)"
+  },
+  "SE_4005": {
+   "ErrorCode": "SE_4005",
+   "ErrorTitle": "Invalid Pairing Code",
+   "ErrorDescription": "The provided pairing code is invalid.",
+   "TechnicalMessage": "The provided pairing code failed Sentry SDK validation.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:176",
+   "source": "SentryErrorCodeConstant.cs:45 (InvalidPairingCode)"
+  },
+  "SE_4006": {
+   "ErrorCode": "SE_4006",
+   "ErrorTitle": "Invalid Redemption Code",
+   "ErrorDescription": "The provided redemption code is invalid.",
+   "TechnicalMessage": "The provided redemption code failed Sentry SDK validation.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:190",
+   "source": "SentryErrorCodeConstant.cs:53 (InvalidRedemptionCode)"
+  },
+  "SE_4007": {
+   "ErrorCode": "SE_4007",
+   "ErrorTitle": "Duplicate Pairing Code",
+   "ErrorDescription": "The pairing code is already stored on the connected dongle.",
+   "TechnicalMessage": "The provided pairing code already exists on a connected Sentry dongle.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:204",
+   "source": "SentryErrorCodeConstant.cs:61 (DuplicatePairingCode)"
+  },
+  "SE_5000": {
+   "ErrorCode": "SE_5000",
+   "ErrorTitle": "Sentry Error",
+   "ErrorDescription": "The Sentry operation could not be completed. Please try again.",
+   "TechnicalMessage": "The Sentry SDK returned an unknown error.",
+   "detail": "ERROR",
+   "detailSource": "SentryService.cs:232",
+   "source": "SentryErrorCodeConstant.cs:69 (UnknownError)"
+  },
+  "SE_5001": {
+   "ErrorCode": "SE_5001",
+   "ErrorTitle": "Invalid Parameter",
+   "ErrorDescription": "The request contains an invalid parameter.",
+   "TechnicalMessage": "The Sentry C API received one or more null parameters.",
+   "detail": null,
+   "detailSource": null,
+   "source": "SentryErrorCodeConstant.cs:77 (NullParameter)"
+  },
+  "SE_5002": {
+   "ErrorCode": "SE_5002",
+   "ErrorTitle": "Session Not Found",
+   "ErrorDescription": "The Sentry session is no longer available.",
+   "TechnicalMessage": "The provided handle does not reference a valid Sentry session.",
+   "detail": null,
+   "detailSource": null,
+   "source": "SentryErrorCodeConstant.cs:85 (AbsentSession)"
+  },
+  "SE_5003": {
+   "ErrorCode": "SE_5003",
+   "ErrorTitle": "Duplicate Session",
+   "ErrorDescription": "The Sentry session already exists.",
+   "TechnicalMessage": "The provided Sentry session already exists.",
+   "detail": null,
+   "detailSource": null,
+   "source": "SentryErrorCodeConstant.cs:93 (DuplicateSession)"
+  },
+  "SE_5004": {
+   "ErrorCode": "SE_5004",
+   "ErrorTitle": "Session Limit Reached",
+   "ErrorDescription": "The maximum number of Sentry sessions has been reached.",
+   "TechnicalMessage": "The Sentry SDK has reached its maximum supported session count.",
+   "detail": null,
+   "detailSource": null,
+   "source": "SentryErrorCodeConstant.cs:101 (SessionOverload)"
+  }
+ }
+}

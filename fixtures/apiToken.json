@@ -1,0 +1,5 @@
+{
+  "_source": "AuthTokenResponse fields (Dtos/Responses/AuthTokenResponse.cs:8-13, Device ApiTokenManager). Values: old mock (UNVERIFIED).",
+  "GetApiTokenCompleted": { "AccessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...", "TokenType": "Bearer", "ExpiresIn": 3600, "Scope": "admin", "RefreshToken": "", "UserName": "" },
+  "AdminLoginCompleted": { "AccessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.admin_token...", "TokenType": "Bearer", "ExpiresIn": 7200, "Scope": "admin", "RefreshToken": "", "UserName": "" }
+}

@@ -1,0 +1,42 @@
+{
+  "_source": "Shape = BridgeXAgent.Shared/Application/Dtos/Responses/TerminalResponse.cs:11-25 (ToJson :26-66, Device KioskCore), built by TerminalService.GetDeviceConfigurationAsync :862-921. Values: MachineNumber/PartnerID/AtmModel kept from the old mock. Everything else UNVERIFIED (comes from the agent's appsettings / cassette data / PIN pad on a real machine).",
+  "MachineNumber": "TERM0001",
+  "PartnerID": "100001",
+  "IsSettlementRequired": false,
+  "IsInitialSetup": { "IsSetUp": true, "ErrorCode": null, "Discription": null },
+  "PinPadKeyManagement": {
+    "DeviceStatusValue": "DEVONLINE",
+    "IsKeyManagementCompleted": true,
+    "Status": null,
+    "ErrorCode": null,
+    "Message": null,
+    "IsPasswordChanged": true,
+    "IsFixed": true,
+    "IsInjectedTransmitKey": true,
+    "IsInjectedNonPinWorkingKey": true
+  },
+  "CassetteCount": 2,
+  "AtmModel": "UK2",
+  "AtmType": "NonRecycler",
+  "AtmCassettes": [1, 2],
+  "KioskCassettes": [1, 2],
+  "ATMProvider": null,
+  "IsCassetteSeparationRequired": false,
+  "AtmTransactionConfig": {
+    "_source": "UNVERIFIED shape: the AtmTransactionConfig class is in a compiled dependency, not in the BridgeX source. Copied from BridgeXAgent/Data/terminalConfig.json:121-134.",
+    "DispensedMode": 0,
+    "SurchargePercentage": 0,
+    "SurchargeAmount": 0,
+    "FastCashAmounts": [20, 40, 60, 80, 100, 0],
+    "DccEnabled": true,
+    "MacEnabled": false,
+    "MinTransactionAmount": 20,
+    "MaxTransactionAmount": 300,
+    "OwnerName": "",
+    "IsCassetteSeparationRequired": false,
+    "AtmCassettes": [1, 2],
+    "KioskCassettes": [1, 2],
+    "IsSurchargeFromTerminal": false
+  },
+  "KeyPattern": []
+}

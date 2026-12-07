@@ -1,0 +1,5 @@
+{
+  "_source": "ReadDataCompleted.ReadData values, used in turn (old mock values). The agent strips \u0002 and \r before sending (BarcodeReaderService.cs:885-895) - the mock does too.",
+  "reads": ["799366461560006371682882520102"],
+  "failReason": "Timeout"
+}

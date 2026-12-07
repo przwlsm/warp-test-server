@@ -1,0 +1,118 @@
+{
+  "_source": "GetJournalCompleted Data - old mock values (UNVERIFIED shape: JournalService.SendJournalDataAsync :100-170 / JournalDataResponse.cs Data object not traced field by field).",
+  "Data": {
+    "totalCount": 11,
+    "result": [
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0087",
+        "journalName": "Event Journal",
+        "journalType": 1,
+        "createdTime": "2026-01-16T18:06:22",
+        "status": "WARNING",
+        "description": "Low cash alert triggered for cassette 1",
+        "displayData": "DEVICE STATUS CHANGE; CASH DISPENSER; LOW CASH ALERT"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0088",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:07:45",
+        "status": "SUCCESS",
+        "description": "Balance inquiry completed",
+        "displayData": "BALANCE INQUIRY; ACCOUNT FROM CHECKING; BALANCE ₹2,450.50;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0089",
+        "journalName": "Event Journal",
+        "journalType": 1,
+        "createdTime": "2026-01-16T18:08:10",
+        "status": "INFO",
+        "description": "Receipt printer paper level low",
+        "displayData": "DEVICE MAINTENANCE; RECEIPT PRINTER; PAPER LOW"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      },
+      {
+        "terminalId": "ATM-DEL-001",
+        "sequenceNumber": "0086",
+        "journalName": "Transaction Journal",
+        "journalType": 0,
+        "createdTime": "2026-01-16T18:05:16",
+        "status": "SUCCESS",
+        "description": "Cash withdrawal completed successfully",
+        "displayData": "NORMAL TRANSACTION; *WITHDRAWAL*; ACCOUNT FROM SAVINGS; REQUESTED ₹500.00;"
+      }
+    ]
+  }
+}

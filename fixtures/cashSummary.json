@@ -1,0 +1,9 @@
+{
+  "_source": "The agent's cassette data. CashDetails / cassetteInfo are BUILT from this exactly as CassetteRepository.GetCassetteDetailResponseAsync does (BridgeXAgent.Shared/Infrastructure/Repositories/CassetteRepository.cs:321-383): each cassette, then a REJ entry per cassette, then a DPC entry per non-zero cash-in denomination, then DPCTOTAL; availableBalance = sum(noteCount*denom), dpcBalance = sum(cash-in), currentBalance = both. Values: cassette 1 = $5 x16 and cassette 2 = $20 x10 and DPC 8 x $1 kept from the old mock's AllDeviceStatus (UNVERIFIED test data - edit freely). Dispenses take notes out, commits add cash-in notes, while the mock runs.",
+  "cassettes": [
+    { "cassetteNo": 1, "denomination": 5, "noteCount": 16, "rejected": 0, "installed": true },
+    { "cassetteNo": 2, "denomination": 20, "noteCount": 10, "rejected": 0, "installed": true }
+  ],
+  "cashIn": { "1": 8, "5": 0, "10": 0, "20": 0, "50": 0, "100": 0 },
+  "isCashBoxAvailable": true
+}

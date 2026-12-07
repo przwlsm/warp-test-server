@@ -1,0 +1,4 @@
+{
+  "_source": "AcceptCardCompleted Data for the EMV path = { Surcharge, CardInsertStatus, CardLockStatus } (BridgeXAgent.Shared/Application/Services/CardReaderService.cs:795-810). Surcharge = AtmTransactionConfig.SurchargeAmount from the agent's host config - UNVERIFIED test value. Insert/lock statuses are enums written as numbers (Common/Enums/BxCardInsertStatus.cs: NotInserted 0, Inserted 1, Removed 2, Unknown 99; BxCardLockStatus.cs: Unlocked 0, Locked 1, Unknown 99).",
+  "surcharge": 0
+}

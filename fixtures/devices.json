@@ -1,0 +1,11 @@
+{
+  "_source": "Which devices the agent has enabled (BridgeXAgent.Shared/Common/BxHelper.cs:12-20, :63-80; from the agent config on a real machine - UNVERIFIED here). A disabled device is null in AllDeviceStatusResponse (TerminalService.cs:576-578 etc.) and false in GetTerminalInfoCompleted. CardDispenser off: the old mock reported it DEVNODEVICE.",
+  "CardReader": true,
+  "CardDispenser": false,
+  "BarcodeScanner": true,
+  "BillAcceptor": true,
+  "ReceiptPrinter": true,
+  "CashDispenser": true,
+  "Pinpad": true,
+  "Indicator": true
+}

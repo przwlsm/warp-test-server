@@ -1,0 +1,19 @@
+{
+  "_source": "HostCommunication answers: HostCommunicationResponse<T> { Data } (Dtos/Responses/HostCommunicationResponse.cs:6-33), Device HostCommunication. CommitTransactionResponse fields: Dtos/Responses/CommitTransactionResponse.cs:8-19; DenominationResult: DenominationResult.cs:9-11. All VALUES are host answers - UNVERIFIED test data. NetworkResponse's class is in a compiled dependency (shape UNVERIFIED) -> null.",
+  "commitApproved": {
+    "TerminalId": "TERM0001",
+    "SequenceNumber": "0001",
+    "IsApproved": true,
+    "Denominations": null,
+    "BalanceAmount": 1000.0,
+    "AuthNo": "123456",
+    "Rrn": "000000000001",
+    "CardNo": "************0102",
+    "CardType": "VISA",
+    "Aid": "A0000000031010",
+    "NetworkResponse": null,
+    "HostSurchargeAmount": 0.0
+  },
+  "reversal": { "ReversalCode": "00", "Description": "Reversal completed" },
+  "transactionOption": { "NetworkResponse": null }
+}

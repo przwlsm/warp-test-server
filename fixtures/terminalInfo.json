@@ -1,0 +1,14 @@
+{
+  "_source": "Shape = Application/Dtos/Responses/TerminalInfoResponse.cs:10-24 (Device KioskCore), built by TerminalService.GetTerminalInfoAsync :435-506. Note the agent puts PartnerID in TerminalId and MachineNumber in CustomerNumber (:479-480) - reproduced by the mock from deviceConfig.json. Vendor = the VENDOR profile name as the agent spells it (Genmega / Hyosung / Atec: BridgeXAgent/Infrastructure/InfrastructureDeviceCollectionExtensions.cs:53-87, reported at TerminalService.cs:475) unless set here - it must match the simulated vendor because the kiosk picks its behaviour from it (flowKit machine/capabilities.ts). ATMProvider/Model/AtmType: old mock values, UNVERIFIED (appsettings on a real machine; the shipped appsettings says Vendor Genmega, ATMProvider liliATM, KioskModel UK2). HostConfig KeyMode/TransactionType are C# enums (PinPadKeyMode, TXN_TYPE) defined in a compiled dependency - their serialized form is UNVERIFIED, old mock strings kept.",
+  "Vendor": null,
+  "ATMProvider": "liliatm",
+  "Model": "MX8800",
+  "AtmType": "NonRecycler",
+  "HostConfig": [
+    {
+      "TerminalId": "TERM0001",
+      "KeyMode": "TR31",
+      "TransactionType": "ATM"
+    }
+  ]
+}

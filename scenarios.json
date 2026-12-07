@@ -1,0 +1,95 @@
+{
+  "_help": "Each scenario overrides the outcomes in 'default'. Select with env SCENARIO=<name> or GET http://localhost:9091/mock/scenario?name=<name>. Single outcomes can be changed live: GET /mock/set?ba.accept=timeout. Outcome meanings are in README.md.",
+  "default": {
+    "ba.notes": [
+      100
+    ],
+    "ba.accept": "ok",
+    "ba.escrowReturnTimer": true,
+    "ba.commit": "ok",
+    "ba.return": "ok",
+    "ba.returnTake": "taken",
+    "ba.refusedTake": "taken",
+    "cd.dispense": "ok",
+    "cd.take": "taken",
+    "card.accept": "ok",
+    "card.take": "taken",
+    "printer.print": "ok",
+    "barcode.read": "ok",
+    "tx.start": "ok",
+    "host.commit": "approved"
+  },
+  "happy": {},
+  "note-20": {
+    "ba.notes": [
+      20
+    ]
+  },
+  "accept-timeout": {
+    "ba.accept": "timeout"
+  },
+  "accept-refused": {
+    "ba.accept": "refused"
+  },
+  "accept-cashbox-removed": {
+    "ba.accept": "cashboxRemoved"
+  },
+  "accept-stacker-full": {
+    "ba.accept": "stackerFull"
+  },
+  "accept-escrow-present": {
+    "ba.accept": "escrowPresent"
+  },
+  "accept-nothing": {
+    "ba.accept": "nothingAccepted"
+  },
+  "no-escrow-return-timer": {
+    "ba.escrowReturnTimer": false
+  },
+  "commit-fail": {
+    "ba.commit": "fail"
+  },
+  "return-fail": {
+    "ba.return": "fail"
+  },
+  "return-not-taken": {
+    "ba.returnTake": "notTaken"
+  },
+  "refused-not-taken": {
+    "ba.accept": "refused",
+    "ba.refusedTake": "notTaken"
+  },
+  "dispense-partial": {
+    "cd.dispense": "partial"
+  },
+  "dispense-none": {
+    "cd.dispense": "none"
+  },
+  "cash-not-taken": {
+    "cd.take": "notTaken"
+  },
+  "card-chip-reset-failed": {
+    "card.accept": "chipResetFailed"
+  },
+  "card-no-insert": {
+    "card.accept": "noInsert"
+  },
+  "card-not-taken": {
+    "card.take": "notTaken"
+  },
+  "printer-paper-out": {
+    "printer.print": "paperOut"
+  },
+  "printer-failed": {
+    "printer.print": "failed"
+  },
+  "barcode-fail": {
+    "barcode.read": "failed"
+  },
+  "tx-start-no-answer": {
+    "tx.start": "noAnswer"
+  },
+  "host-declined": {
+    "host.commit": "declined"
+  }
+}
